@@ -45,6 +45,13 @@ h1 .hl{color:var(--mint)}
 .btn-ghost{border:2px solid var(--sky);color:#fff}
 .btn-ghost:hover{background:rgba(255,255,255,.08)}
 .cta-note{margin-top:16px;color:#B9CFEA;font-size:.93rem}
+.hero-top{display:flex;gap:36px;align-items:center;flex-wrap:wrap}
+.hero-text{flex:1 1 480px;min-width:0}
+.hero-photo{flex:0 0 auto;text-align:center}
+.hero-photo img{width:190px;height:190px;object-fit:cover;border-radius:24px;border:4px solid rgba(255,255,255,.85);box-shadow:0 16px 40px rgba(0,0,0,.35);display:block}
+.hero-photo figcaption{margin-top:12px;color:#DCE8F7;font-size:.92rem;font-weight:600}
+.hero-photo figcaption span{display:block;color:var(--mint);font-weight:500;font-size:.85rem}
+.project-img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line);margin-bottom:18px;background:#EEF3F9}
 .hero-points{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:14px;max-width:920px}
 .point{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:16px 18px}
 .point strong{display:block;color:#fff;margin-bottom:4px}
@@ -89,7 +96,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn,.card{transition:none}}
-@media (max-width:560px){.hero{padding:44px 0 52px}section{padding:42px 0 4px}.btn{width:100%;text-align:center;padding:14px 16px}.mid-cta .btn{width:100%}.contact{padding:32px 20px}nav{gap:10px 14px}.brand{font-size:1rem}.brand span{display:block;font-size:.85rem}header .wrap{gap:10px}.card,.step{padding:22px 20px}}
+@media (max-width:560px){.hero-photo{margin:0 auto}.hero-photo img{width:150px;height:150px}.hero{padding:44px 0 52px}section{padding:42px 0 4px}.btn{width:100%;text-align:center;padding:14px 16px}.mid-cta .btn{width:100%}.contact{padding:32px 20px}nav{gap:10px 14px}.brand{font-size:1rem}.brand span{display:block;font-size:.85rem}header .wrap{gap:10px}.card,.step{padding:22px 20px}}
 </style>
 </head>
 <body>
@@ -107,14 +114,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 
 <div class="hero">
   <div class="wrap">
-    <p class="eyebrow">Websites for small businesses</p>
-    <h1>Your website should bring you <span class="hl">bookings and orders</span> — not lose them.</h1>
-    <p class="sub">I build fast, mobile-first websites for restaurants, bakeries, salons, clinics and local shops, so customers on their phone can see your menu or services, your prices and hours, and book or order in under a minute. If your site is missing, outdated, or scores poorly on mobile, I fix exactly that.</p>
-    <div class="cta-row">
-      <a class="btn btn-primary" href="mailto:umar00002040@gmail.com?subject=10-minute%20Google%20Meet%20about%20my%20website">Book a free 10-minute Google Meet</a>
-      <a class="btn btn-ghost" href="#work">See recent work</a>
+    <div class="hero-top">
+      <div class="hero-text">
+        <p class="eyebrow">Websites for small businesses</p>
+        <h1>Your website should bring you <span class="hl">bookings and orders</span> — not lose them.</h1>
+        <p class="sub">I build fast, mobile-first websites for restaurants, bakeries, salons, clinics and local shops, so customers on their phone can see your menu or services, your prices and hours, and book or order in under a minute. If your site is missing, outdated, or scores poorly on mobile, I fix exactly that.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:umar00002040@gmail.com?subject=10-minute%20Google%20Meet%20about%20my%20website">Book a free 10-minute Google Meet</a>
+          <a class="btn btn-ghost" href="#work">See recent work</a>
+        </div>
+        <p class="cta-note">I'll show you exactly what I'd change on your site first. No obligation, no price talk on the call.</p>
+      </div>
+      <figure class="hero-photo">
+        <img src="umar.jpg" alt="Umar Farooq, full-stack web developer" width="228" height="228" loading="eager">
+        <figcaption>Umar Farooq<span>Full-Stack Web Developer</span></figcaption>
+      </figure>
     </div>
-    <p class="cta-note">I'll show you exactly what I'd change on your site first. No obligation, no price talk on the call.</p>
     <div class="hero-points">
       <div class="point"><strong>Mobile-first, always</strong><span>Most local customers find you on a phone. Your site will be clear and fast on every screen size.</span></div>
       <div class="point"><strong>Booking &amp; ordering built in</strong><span>Appointments, pre-orders and reservations customers can actually finish — not a phone number and hope.</span></div>
@@ -168,6 +183,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     <p class="lead">Live work you can open and check yourself, plus the systems behind it.</p>
     <div class="grid">
       <div class="card">
+        <img class="project-img" src="honeytop-foods.jpg" alt="HoneyTop Foods live online honey shop homepage" width="900" height="501" loading="lazy">
         <span class="tag">Live online shop</span>
         <h3>HoneyTop Foods</h3>
         <p>A live online honey shop I built and deployed — the same kind of storefront I'd build for your products.</p>
@@ -179,6 +195,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         <p class="visit"><a href="https://honeytopfoods.com" target="_blank" rel="noopener">Visit honeytopfoods.com →</a></p>
       </div>
       <div class="card alt">
+        <img class="project-img" src="techtrack-eats.jpg" alt="TechTrack Eats restaurant management dashboard with orders, tables and menu modules" width="900" height="359" loading="lazy">
         <span class="tag blue">Restaurant system · In development</span>
         <h3>TechTrack Eats</h3>
         <p>A multi-restaurant management platform I'm building end to end — it shows the booking, ordering and dashboard side a restaurant or cafe client would actually use.</p>
