@@ -96,6 +96,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn,.card{transition:none}}
+
+.proof-strip{background:#fff;border-bottom:1px solid var(--line);padding:20px 0}
+.proof-strip .wrap{display:flex;flex-wrap:wrap;gap:12px 34px;justify-content:center;text-align:center}
+.proof-strip strong{color:var(--navy)} .proof-strip span{color:var(--muted);font-size:.93rem}
+.proof-strip a{text-decoration:none;font-weight:700}.proof-strip a:hover{text-decoration:underline}
+.case{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}
+.case p{font-size:.94rem;margin-bottom:8px}.case b{color:var(--navy)}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+summary{cursor:pointer;font-weight:700;color:var(--navy)}
+details p{color:var(--muted);font-size:.96rem;margin-top:10px}
+.avail{display:inline-flex;gap:8px;align-items:center;background:rgba(5,150,105,.18);border:1px solid rgba(143,227,195,.55);color:#DFF7EC;border-radius:999px;padding:6px 13px;font-size:.88rem;font-weight:700;margin-bottom:18px}
+.avail i{width:9px;height:9px;border-radius:50%;background:#34D399;display:block}
 @media (max-width:560px){.hero-photo{margin:0 auto}.hero-photo img{width:150px;height:150px}.hero{padding:44px 0 52px}section{padding:42px 0 4px}.btn{width:100%;text-align:center;padding:14px 16px}.mid-cta .btn{width:100%}.contact{padding:32px 20px}nav{gap:10px 14px}.brand{font-size:1rem}.brand span{display:block;font-size:.85rem}header .wrap{gap:10px}.card,.step{padding:22px 20px}}
 </style>
 </head>
@@ -106,7 +120,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     <nav>
       <a href="#services">Services</a>
       <a href="#work">Recent work</a>
+      <a href="#about">About</a>
       <a href="#process">How it works</a>
+      <a href="#faq">FAQ</a>
       <a class="nav-cta" href="#contact">Book a 10-min Meet</a>
     </nav>
   </div>
@@ -116,6 +132,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   <div class="wrap">
     <div class="hero-top">
       <div class="hero-text">
+        <p class="avail"><i></i>Available for new small-business projects</p>
         <p class="eyebrow">Websites for small businesses</p>
         <h1>Your website should bring you <span class="hl">bookings and orders</span> — not lose them.</h1>
         <p class="sub">I build fast, mobile-first websites for restaurants, bakeries, salons, clinics and local shops, so customers on their phone can see your menu or services, your prices and hours, and book or order in under a minute. If your site is missing, outdated, or scores poorly on mobile, I fix exactly that.</p>
@@ -135,6 +152,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       <div class="point"><strong>Booking &amp; ordering built in</strong><span>Appointments, pre-orders and reservations customers can actually finish — not a phone number and hope.</span></div>
       <div class="point"><strong>You stay in control</strong><span>Update your menu, prices and photos yourself in minutes, with a simple dashboard.</span></div>
     </div>
+  </div>
+</div>
+
+<div class="proof-strip" aria-label="Proof">
+  <div class="wrap">
+    <span><strong>Live client shop:</strong> <a href="https://honeytopfoods.com" target="_blank" rel="noopener">honeytopfoods.com</a></span>
+    <span><strong>Open code:</strong> <a href="https://github.com/Umarfarooq333" target="_blank" rel="noopener">GitHub</a></span>
+    <span><strong>Built for:</strong> restaurants · bakeries · salons · clinics · local shops</span>
+    <span><strong>Next step:</strong> free 10-minute Google Meet</span>
   </div>
 </div>
 
@@ -178,15 +204,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   </section>
 
   <section id="work" class="work reveal">
-    <p class="kicker">Recent work</p>
-    <h2>Real projects, not mockups</h2>
-    <p class="lead">Live work you can open and check yourself, plus the systems behind it.</p>
+    <p class="kicker">Selected work</p>
+    <h2>Proof you can open and check</h2>
+    <p class="lead">Three projects, each shown the way clients judge them: the problem, what I built, and what it lets the business do. No invented results — live links and open code instead.</p>
     <div class="grid">
       <div class="card">
         <img class="project-img" src="honeytop-foods.jpg" alt="HoneyTop Foods live online honey shop homepage" width="900" height="501" loading="lazy">
         <span class="tag">Live online shop</span>
         <h3>HoneyTop Foods</h3>
         <p>A live online honey shop I built and deployed — the same kind of storefront I'd build for your products.</p>
+        <div class="case"><p><b>Problem:</b> products need to be browsable and buyable online, especially on a phone.</p><p><b>What I built:</b> a deployed storefront with catalogue, cart and checkout.</p></div>
         <ul class="outcomes">
           <li>Product catalogue with mobile-first storefront</li>
           <li>Cart and checkout flow for real orders</li>
@@ -199,6 +226,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         <span class="tag blue">Restaurant system · In development</span>
         <h3>TechTrack Eats</h3>
         <p>A multi-restaurant management platform I'm building end to end — it shows the booking, ordering and dashboard side a restaurant or cafe client would actually use.</p>
+        <div class="case"><p><b>Problem:</b> restaurants juggle orders, tables, kitchen and cash in separate places.</p><p><b>What I'm building:</b> one system that brings them together, labelled honestly as in development.</p></div>
         <ul class="outcomes">
           <li>Orders, take-order POS and kitchen display (KDS)</li>
           <li>Floor plan and table management</li>
@@ -210,6 +238,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         <span class="tag">Full-stack e-commerce · MERN</span>
         <h3>E-Commerce Project</h3>
         <p>A full-stack e-commerce application built with MongoDB, Express, React and Node.js — open source, so you can see exactly how I build.</p>
+        <div class="case"><p><b>Problem:</b> an online shop needs secure accounts and an admin side, not just product pages.</p><p><b>What I built:</b> the full MERN system behind the storefront, open on GitHub.</p></div>
         <ul class="outcomes">
           <li>User authentication and admin dashboard</li>
           <li>Product and category management with image uploads</li>
@@ -282,9 +311,34 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     </div>
   </section>
 
+  <section id="about" class="reveal">
+    <p class="kicker">About</p>
+    <h2>One developer, end to end</h2>
+    <p class="lead">You deal with me directly — the person who designs, builds, tests and launches your site.</p>
+    <div class="about">
+      <div class="card"><h3>Who I help</h3><p>Restaurants, bakeries, salons, clinics and local shops whose website is missing, outdated, or hard to use on a phone — and who are losing bookings and orders because of it.</p></div>
+      <div class="card"><h3>How I work</h3><p>Mobile-first, tested on phone, tablet and desktop before handover, with a dashboard so you can update menus, prices and photos yourself. Clear plan and price in writing before any build starts.</p></div>
+      <div class="card"><h3>What I won't do</h3><p>No pressure on the first call, no price invented before I understand your needs, and no finished claim for work still in development. If a simple fix is enough, I'll say so.</p></div>
+    </div>
+  </section>
+
+  <section id="faq" class="reveal">
+    <p class="kicker">FAQ</p>
+    <h2>Questions clients ask first</h2>
+    <p class="lead">Straight answers before we ever talk.</p>
+    <div class="faq">
+      <details><summary>How much will my website cost?</summary><p>It depends on what you need — a redesign, booking, ordering or a full shop are different builds. That's why the first step is a free 10-minute Meet: afterwards you get a clear plan and price in writing, and you decide with no pressure.</p></details>
+      <details><summary>I already have a website. Can you improve it?</summary><p>Yes. If it scores poorly on mobile, hides your services and prices, or has no way to book or order, I'll show you exactly what I'd fix first and rebuild what's needed.</p></details>
+      <details><summary>I have no website at all. Where do we start?</summary><p>With your services, prices, hours, photos and location on a fast mobile-first site, plus booking or ordering if your customers need it. We agree the exact list before I build.</p></details>
+      <details><summary>Will I be able to update it myself?</summary><p>Yes — menus, prices, photos and hours through a simple dashboard, and I'll show you how. Everyday updates shouldn't need a developer.</p></details>
+      <details><summary>What happens on the 10-minute Meet?</summary><p>We look at your current site together, I show you the first fixes I'd make, and I ask what bookings or orders matter most to you. No price is decided on the call; the written plan comes after.</p></details>
+      <details><summary>Do you work remotely?</summary><p>Yes. Everything — the Meet, the written plan, build updates and launch — is handled online, and your site is tested on phone, tablet and desktop before handover.</p></details>
+    </div>
+  </section>
+
   <div class="contact reveal" id="contact">
     <h2>Let's look at your website together</h2>
-    <p>Reply to my email, or write to me directly, and I'll send you a Google Meet link for a free 10-minute call. I'll show you what your site could look like — then you decide.</p>
+    <p>Reply to my email, or write to me directly, and I'll send you a Google Meet link for a free 10-minute call. I'll show you what your site could look like — then you decide. Tell me your business name and current website if you have one, and what you'd like customers to do: book, order, or buy.</p>
     <a class="btn btn-primary" href="mailto:umar00002040@gmail.com?subject=10-minute%20Google%20Meet%20about%20my%20website">Email umar00002040@gmail.com</a>
     <p class="cta-note">Prefer to check my work first? <a href="https://honeytopfoods.com" target="_blank" rel="noopener" style="color:#8FE3C3;font-weight:700">honeytopfoods.com</a> is live, and my code is on <a href="https://github.com/Umarfarooq333" target="_blank" rel="noopener" style="color:#8FE3C3;font-weight:700">GitHub</a>.</p>
   </div>
