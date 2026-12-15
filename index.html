@@ -111,11 +111,20 @@ details p{color:var(--muted);font-size:.96rem;margin-top:10px}
 .avail{display:inline-flex;gap:8px;align-items:center;background:rgba(5,150,105,.18);border:1px solid rgba(143,227,195,.55);color:#DFF7EC;border-radius:999px;padding:6px 13px;font-size:.88rem;font-weight:700;margin-bottom:18px}
 .avail i{width:9px;height:9px;border-radius:50%;background:#34D399;display:block}
 @media (max-width:560px){.hero-photo{margin:0 auto}.hero-photo img{width:150px;height:150px}.hero{padding:44px 0 52px}section{padding:42px 0 4px}.btn{width:100%;text-align:center;padding:14px 16px}.mid-cta .btn{width:100%}.contact{padding:32px 20px}nav{gap:10px 14px}.brand{font-size:1rem}.brand span{display:block;font-size:.85rem}header .wrap{gap:10px}.card,.step{padding:22px 20px}}
-.wa-float{position:fixed;right:calc(18px + env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(10,37,64,.35);z-index:90;transition:transform .18s ease,box-shadow .18s ease}
-.wa-float:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(10,37,64,.4)}
+/* Floating WhatsApp pill: labelled, always visible, bottom-right */
+.wa-float{position:fixed;right:calc(20px + env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));z-index:90;display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:7px 20px 7px 8px;border-radius:999px;background:#fff;color:var(--navy);text-decoration:none;font-weight:800;font-size:.98rem;line-height:1;letter-spacing:-.01em;border:1px solid rgba(10,37,64,.08);box-shadow:0 10px 30px rgba(10,37,64,.22),0 2px 8px rgba(10,37,64,.14);transition:transform .18s ease,box-shadow .18s ease;animation:wa-in .45s ease both}
+.wa-float .wa-ico{position:relative;flex:0 0 auto;width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,#2BE070,#1EBE5D);display:flex;align-items:center;justify-content:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.wa-float .wa-ico::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 0 rgba(37,211,102,.45);animation:wa-pulse 1.8s ease-out 3}
+.wa-float svg{width:24px;height:24px;fill:#fff;display:block}
+.wa-float .wa-label{white-space:nowrap}
+.wa-float .wa-label small{display:block;font-weight:600;font-size:.74rem;color:var(--muted);margin-top:3px;letter-spacing:0}
+.wa-float:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(10,37,64,.26),0 3px 10px rgba(10,37,64,.16)}
+.wa-float:active{transform:translateY(0) scale(.98)}
 .wa-float:focus-visible{outline:3px solid #128C7E;outline-offset:3px}
-.wa-float svg{width:30px;height:30px;fill:#fff;display:block}
-@media (prefers-reduced-motion:reduce){.wa-float{transition:none}.wa-float:hover{transform:none}}
+@keyframes wa-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes wa-pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.45)}70%{box-shadow:0 0 0 12px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+@media (max-width:560px){.wa-float{right:calc(14px + env(safe-area-inset-right));bottom:calc(14px + env(safe-area-inset-bottom));min-height:52px;padding:6px 16px 6px 7px;gap:9px;font-size:.94rem}.wa-float .wa-ico{width:39px;height:39px}.wa-float svg{width:22px;height:22px}.wa-float .wa-label small{display:none}.wa-float .wa-long{display:none}}
+@media (prefers-reduced-motion:reduce){.wa-float{transition:none;animation:none}.wa-float:hover{transform:none}.wa-float .wa-ico::after{animation:none}}
 </style>
 </head>
 <body>
@@ -359,7 +368,7 @@ details p{color:var(--muted);font-size:.96rem;margin-top:10px}
     <div><a href="mailto:umar00002040@gmail.com">umar00002040@gmail.com</a> · <a href="tel:+923334774994">0333-4774994</a> · <a href="https://wa.me/923334774994" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://github.com/Umarfarooq333" target="_blank" rel="noopener">github.com/Umarfarooq333</a></div>
   </div>
 </footer>
-<a class="wa-float" href="https://wa.me/923334774994" target="_blank" rel="noopener" aria-label="Chat with Umar Farooq on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4.6 28l6.3-1.6c1.5.8 3.3 1.3 5.1 1.3 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm0 21.9c-1.7 0-3.4-.5-4.9-1.4l-.4-.2-3.6 1 1-3.5-.2-.4a9.8 9.8 0 0 1-1.6-5.5C6.3 9.5 10.7 5.2 16 5.2s9.7 4.4 9.7 9.7-4.3 10-9.7 10zm5.4-7.4c-.3-.1-1.8-.9-2-1s-.4-.1-.6.1-.7.9-.9 1-.3.2-.6.1c-2.8-1.4-4.6-2.5-6.4-5.6-.5-.8.5-.8 1.3-2.6.1-.3 0-.5 0-.7l-.9-2.2c-.2-.6-.5-.5-.6-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></a>
+<a class="wa-float" href="https://wa.me/923334774994" target="_blank" rel="noopener" aria-label="Chat with Umar Farooq on WhatsApp"><span class="wa-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span><span class="wa-label"><span class="wa-long">Chat on </span>WhatsApp<small>0333-4774994</small></span></a>
 <script>
 (function(){
   var els=document.querySelectorAll('.reveal');
